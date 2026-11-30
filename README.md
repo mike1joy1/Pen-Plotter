@@ -56,7 +56,6 @@ You will need to adjust pin mappings and machine dimensions for your own hardwar
 # Art - Plotform
 
 You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.art/)
-![Forms Icosa](Media/Prints/Forms%20Series/20250916_152326758_iOS.jpg)
 
 ## Files
 
@@ -69,6 +68,8 @@ I've included some useful UserObjects and definitions that you may find useful w
 | `Get Geometry.ghuser` | Get previously baked attributed geometry (load plots from Rhino file) |
 | `Construct GCode.ghuser` | Turn curves and points into G-code for your plotter |
 
+**Requirements:** Rhino 8, I try to keep to vanilla Grasshopper components or very common plugins.
+
 For obvious reasons, the scripts and Grasshopper files for my designs are kept close to my chest.
 
 ## My process
@@ -77,8 +78,7 @@ For obvious reasons, the scripts and Grasshopper files for my designs are kept c
 2. **Convert to G-code:** my user objects turn curves into G-code for the plotter, handling pen up and down moves while also optimising plot order. Sometimes my art stays in the digital realm (e.g. animations), but more often than not I like to realise it into something physical.
 3. **Plot:** set-up each print and send G-code to the plotter. Usually ink on paper but can vary. For limited editions, I delete all G-code and Rhino/Grasshopper files once all editions are made as a guarentee they will forever be limited.
 
-**Requirements:** Rhino 8, I try to keep to vanilla Grasshopper components or very common plugins.
-
+![Forms Icosa](Media/Prints/Forms%20Series/20250916_152326758_iOS.jpg)
 
 ## About Me
 
