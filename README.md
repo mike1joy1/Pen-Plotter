@@ -60,7 +60,7 @@ You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.
 
 ## Files
 
-I've included some useful UserObjects and definitions that you may find useful when transforming your curves into G-code for plots. They can be found here `Rhino%20Grasshopper/`. Feel free to use them as you wish. Each is a cluster that can be easily modified to your needs. I expect anyone using the `Construct GCode.ghuser` cluster to look inside and edit the G-code formatting to fit your machine.
+I've included some useful UserObjects and definitions that you may find useful when transforming your curves into G-code for plots. They can be found in `Rhino Grasshopper/`. Feel free to use them as you wish. Each is a cluster that can be easily modified to your needs. I expect anyone using the `Construct GCode.ghuser` cluster to look inside and edit the G-code formatting to fit your machine.
 
 | User Object | Contents |
 |---|---|
