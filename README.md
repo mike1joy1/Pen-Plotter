@@ -57,6 +57,8 @@ You will need to adjust pin mappings and machine dimensions for your own hardwar
 
 You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.art/)
 
+![Forms: Icosa](Media/Prints/Forms Series/20250916_152326758_iOS.jpg)
+
 ## My process
 
 1. **Design:** once I have a concept and composition and have decided on materials, colours and tools, I create drawings in Grasshopper (Rhino) using a combination of generative techniques, simulation and manual drawing and manipulation. I like to think of my process as a hacker-esque collaboration of human and machine with **absolutely no AI at any stage**.
