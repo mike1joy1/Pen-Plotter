@@ -57,7 +57,7 @@ You will need to adjust pin mappings and machine dimensions for your own hardwar
 
 You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.art/)
 
-![Forms Icosa]("Media/Prints/Forms Series/20250916_152326758_iOS.jpg")
+![Forms Icosa]("Media/Prints/Forms%20Series/20250916_152326758_iOS.jpg")
 
 ## My process
 
