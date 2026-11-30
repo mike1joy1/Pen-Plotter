@@ -23,8 +23,8 @@ I wanted a plotter big enough to make gallery-scale generative drawings while ha
 | Folder | Contents |
 |---|---|
 | `Plotter/CAD/` | STL files for the 3D-printed parts |
-| `Plotter/Klipper_Mainsail/` | Klipper configuration and test GCode |
-| `Rhino Grasshopper/` | Grasshopper definitions and user objects for generating plotter GCode |
+| `Plotter/Klipper_Mainsail/` | Klipper configuration and test G-code |
+| `Rhino Grasshopper/` | Grasshopper definitions and user objects for generating plotter G-code |
 | `Media/` | Photos and videos of the plotter and prints |
 
 ## Hardware
@@ -46,7 +46,7 @@ The most important 3D-printed parts are in [`Plotter/CAD/`]. Most of the parts w
 
 ## Software and control
 
-The plotter runs [Klipper](https://www.klipper3d.org/) on a Raspberry Pi. Klipper is designed for 3D printers, so I configured it for pen plotting with macros to control servos for pen lifting and lowering. GCode (utilising these macros) is generated with my Grasshopper definitions and User Objects. The plotter is operated from a computer over the network (Mainsail).
+The plotter runs [Klipper](https://www.klipper3d.org/) on a Raspberry Pi. Klipper is designed for 3D printers, so I configured it for pen plotting with macros to control servos for pen lifting and lowering. G-code (utilising these macros) is generated with my Grasshopper definitions and User Objects. The plotter is operated from a computer over the network (Mainsail).
 
 The most important files in `Plotter/Klipper_Mainsail/` are the Klipper printer configuration files.
 
@@ -61,7 +61,7 @@ You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.
 
 1. **Design:** once I have a concept and composition and have decided on materials, colours and tools, I create drawings in Grasshopper (Rhino) using a combination of generative techniques, simulation and manual drawing and manipulation. I like to think of my process as a hacker-esque collaboration of human and machine with **absolutely no AI at any stage**.
 2. **Convert to G-code:** my user objects turn curves into G-code for the plotter, handling pen up and down moves while also optimising plot order. Sometimes my art stays in the digital realm (e.g. animations), but more often than not I like to realise it into something physical.
-3. **Plot:** set-up each print and send G-code to the plotter. Usually ink on paper but can vary. For limited editions, I delete all GCode and Rhino/Grasshopper files once all editions are made as a guarentee they will forever be limited.
+3. **Plot:** set-up each print and send G-code to the plotter. Usually ink on paper but can vary. For limited editions, I delete all G-code and Rhino/Grasshopper files once all editions are made as a guarentee they will forever be limited.
 
 **Requirements:** Rhino 8, I try to keep to vanilla Grasshopper components or very common plugins.
 
