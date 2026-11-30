@@ -56,8 +56,20 @@ You will need to adjust pin mappings and machine dimensions for your own hardwar
 # Art - Plotform
 
 You can find me on Instagram [@plotform.art](https://www.instagram.com/plotform.art/)
-
 ![Forms Icosa](Media/Prints/Forms%20Series/20250916_152326758_iOS.jpg)
+
+## Files
+
+I've included some useful UserObjects and definitions that you may find useful when transforming your curves into G-code for plots. They can be found here `Rhino%20Grasshopper/`. Feel free to use them as you wish. Each is a cluster that can be easily modified to your needs. I expect anyone using the `Construct GCode.ghuser` cluster to look inside and edit the G-code formatting to fit your machine.
+
+| User Object | Contents |
+|---|---|
+| `Optimise Curve Order.ghuser` | Optimise the order of curves to reduce plot time (Asymmetric travelling salesman problem) |
+| `Prep for Bake.ghuser` | Attribute geometry so it can be baked with plot order, tool, etc baked with it (so you can save plots with a Rhino file) |
+| `Get Geometry.ghuser` | Get previously baked attributed geometry (load plots from Rhino file) |
+| `Construct GCode.ghuser` | Turn curves and points into G-code for your plotter |
+
+For obvious reasons, the scripts and Grasshopper files for my designs are kept close to my chest.
 
 ## My process
 
